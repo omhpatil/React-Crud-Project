@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/omhpatil/React-Crud-Project/static/css/main.f855e6bc.css",
+    "main.js": "/omhpatil/React-Crud-Project/static/js/main.ae13947f.js",
+    "static/js/453.4a4e0e5a.chunk.js": "/omhpatil/React-Crud-Project/static/js/453.4a4e0e5a.chunk.js",
+    "index.html": "/omhpatil/React-Crud-Project/index.html",
+    "main.f855e6bc.css.map": "/omhpatil/React-Crud-Project/static/css/main.f855e6bc.css.map",
+    "main.ae13947f.js.map": "/omhpatil/React-Crud-Project/static/js/main.ae13947f.js.map",
+    "453.4a4e0e5a.chunk.js.map": "/omhpatil/React-Crud-Project/static/js/453.4a4e0e5a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.ae13947f.js"
+  ]
+}
